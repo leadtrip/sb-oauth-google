@@ -1,0 +1,12 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: sb-oauth-google
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: <CREATED IN GOOGLE CONSOLE>
+            client-secret: <CREATED IN GOOGLE CONSOLE>
